@@ -1,0 +1,24 @@
+{
+  "name": "package.json",
+  "version": "1.0.0",
+  "description": "> My notes, code and projects from the GenAI JS Cohort, built with JavaScript and Node.js.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "npm run dev"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/singhayush007/GENAI_JS.git"
+  },
+  "author": "Ayush Singh",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/singhayush007/GENAI_JS/issues"
+  },
+  "homepage": "https://github.com/singhayush007/GENAI_JS#readme",
+  "dependencies": {
+    "openai": "^7.83.0",
+    "tiktoken": "^1.0.22"
+  }
+}
