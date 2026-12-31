@@ -1,218 +1,298 @@
-# 🤖 GENAI_JS — The Complete Generative AI Engineering Course by **Rohit Negi**
+# 🤖 GENAI_JS — GenAI Cohort by **Chai aur Code**
 
-> **Build & Deploy Autonomous AI Agents using JavaScript**
-> *Live Course by Rohit Negi | Strike Platform*
+> My notes, code and projects from the GenAI JS Cohort, built with JavaScript and Node.js.
 
-[![Course](https://img.shields.io/badge/Platform-Strike-blue)](https://strikes.in)
+**👨‍🏫 Lead Instructor:** Hitesh Choudhary
+**📅 Cohort:** 29 June 2026 – 14 September 2026
+**🔗 Course page:** [chaicode.com/cohorts/gen-ai](https://chaicode.com/cohorts/gen-ai)
+
+[![Cohort](https://img.shields.io/badge/Cohort-Chai%20aur%20Code-orange)](https://chaicode.com/cohorts/gen-ai)
 [![Language](https://img.shields.io/badge/Language-JavaScript-yellow)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![Stack](https://img.shields.io/badge/Stack-LangChain%20%7C%20LangGraph%20%7C%20LangSmith-green)]()
-[![Status](https://img.shields.io/badge/Status-Active-brightgreen)]()
+[![Runtime](https://img.shields.io/badge/Runtime-Node.js-green)](https://nodejs.org)
 
 ---
 
-## 📖 Course Description
+## 📖 About
 
-This is the definitive course for anyone serious about building the next generation of AI. We take you on a comprehensive journey from **zero to hero** — starting with the fundamental concepts of Generative AI and the Transformer architecture, then immediately applying that knowledge to **build, test, and deploy sophisticated autonomous AI agents** capable of reasoning, planning, and using tools to solve complex real-world problems.
-
-Using the modern AI stack — **LangChain, LangGraph, and LangSmith** — you will graduate with a strong portfolio of intelligent agents and the complete skill set of a modern AI Engineer.
-
-**📅 Course Start:** 3 December 2025
-**🕘 Class Timing:** Wednesday & Friday — 9:00 PM (Live)
-**🎥 Recordings:** Available after each live class
+This cohort goes from how an LLM processes a message to building RAG systems, agents, memory layers and MCP servers. This repository tracks my learning along the way.
 
 ---
 
-## 🗂️ Course Structure
+## 🗺️ Course Map
 
-```
-GENAI_JS/
-├── Part-I/      → Core Concepts & Theoretical Foundations
-├── Part-II/     → Building Applications & Autonomous Agents
-└── Part-III/    → Production, Evaluation & Mastery
-```
+| # | Section | Topics |
+|---|---|---|
+| 1 | [Foundation](#1-foundation) | Transformers, API Platforms, Prompt Engineering, Streaming ChatGPT Clone |
+| 2 | [AI System Design](#2-ai-system-design) | RAG Architecture, Qdrant, Production Ingestion |
+| 3 | [Vectorless Indexing](#3-vectorless-indexing) | Limits of Vector RAG, Vectorless Retrieval |
+| 4 | [AI Powered Projects](#4-ai-powered-projects) | NotebookLM Clone, AI Pitch Deck |
+| 5 | [Agentic Workflows](#5-agentic-workflows) | Agent Fundamentals, CLI Agent from Scratch |
+| 6 | [Agentic SDK](#6-agentic-sdk) | OpenAI Agents SDK, Managed Tools and Voice |
+| 7 | [Claude 101](#7-claude-101) | Claude's Unique Primitives, Claude Agent SDK |
+| 8 | [Agentic AI Project](#8-agentic-ai-project) | AutoWiki for Git |
+| 9 | [Memory Layer](#9-memory-layer) | Architecture, Implementations |
+| 10 | [Adapting AI Ecosystem](#10-adapting-ai-ecosystem) | MCP, Skills, Plugins |
+| ⭐ | [Bonus](#bonus) | Bounties, Quizzes, Hackathons, Peer Review |
 
 ---
 
 ## 📚 Syllabus
 
-### 🔷 PART I — Core Concepts & Theoretical Foundations
+## 1. Foundation
 
-#### Module 1: The New Age of AI — Introduction to Generative AI
-- `1.1` The AI Landscape: Differentiating AI, Machine Learning, Deep Learning, and Generative AI
-- `1.2` What is Generative AI? Understanding the shift from discriminative to generative models
-- `1.3` A High-Level Look at LLMs: Capabilities and Limitations
-- `1.4` The GenAI Ecosystem: Key Players (OpenAI, Google, Meta), Models (GPT, Llama), and the Open-Source Movement
+### Transformers
+- What happens when you send a message to an LLM
+- How transformers process text internally
+- Tokenization and how text becomes numbers
+- Attention mechanism and why it matters
+- Embeddings and vector space intuition
+- Context windows and what happens when you exceed them
+- Temperature, top-p and how randomness is controlled
 
-#### Module 2: How Language Models "Think" — Tokens, Prompts & Predictions
-- `2.1` From Text to Numbers: The Concept of Tokenization
-- `2.2` The Core Interaction: Prompts, Completions, and the Context Window
-- `2.3` The Predictive Engine: An intuitive look at the autoregressive nature of LLMs
-- `2.4` Parametric Knowledge vs. Source Knowledge: Why external data is crucial for smart agents
+### API Platforms
+- Setting up your Node.js project from scratch
+- Exploring OpenAI API Dashboard
+- Understanding Claude APIs
+- Gemini APIs via Google AI Studio
+- Reading and handling the response object
+- Streaming responses end-to-end
+- Running local LLMs with Ollama
+- Generating embeddings on your own machine
+- Picking the right model for cost, speed and quality
 
-#### Module 3: Unlocking the Black Box — Intuition for Deep Learning
-- `3.1` The Building Blocks: Artificial Neurons and Neural Networks
-- `3.2` The Learning Process: A clear, non-mathematical explanation of Loss Functions, Gradient Descent, and Backpropagation
-- `3.3` Why "Deep" Learning? The power of multiple layers in learning complex patterns
+### Prompt Engineering
+- Zero-shot prompting
+- Few-shot prompting with examples
+- Role prompting and personas
+- Chain-of-Thought prompting
+- Self-consistency technique
+- ReAct prompting
+- Negative prompting and setting constraints
+- Getting reliable structured output like JSON
+- Prompt chaining across multiple calls
+- Common prompt mistakes and how to fix them
 
-#### Module 4: The Engine of Modern LLMs — Transformer Architecture
-- `4.1` The Core Innovation: The Self-Attention Mechanism
-- `4.2` Positional Encodings: How a model understands word order while processing everything at once
-- `4.3` Deconstructing the Transformer: A walkthrough of its key components
-
-#### Module 5: Representing Meaning — Embeddings & Vector Databases
-- `5.1` What are Vector Embeddings? Representing data as points in high-dimensional space
-- `5.2` The Need for Vector Databases: Why SQL and NoSQL databases are not enough for AI
-- `5.3` Inside the Search Engine: Intuition behind Approximate Nearest Neighbor (ANN) algorithms
-- `5.4` Hands-On: Setting up and using Qdrant, Pinecone, or PG Vector
-
----
-
-### 🔷 PART II — Building Applications & Autonomous Agents
-
-#### Module 6: The Modern AI Stack — Introduction to LangChain
-- `6.1` Why LangChain? The philosophy of composing LLM calls into chains and applications
-- `6.2` Core LangChain Components: Models, Prompts, and Output Parsers
-- `6.3` Building Your First LLM Chain: A hands-on "Hello, World!" for GenAI apps
-
-#### Module 7: Building the Knowledge Base for Agents — RAG In-Depth
-- `7.1` Architecting the Full RAG Pipeline: Ingestion → Chunking → Embedding → Indexing → Retrieval → Generation
-- `7.2` Practical Implementation: Building a robust "Chat with Your Documents" application
-- `7.3` Laying the Foundation: Understanding how RAG provides knowledge retrieval for intelligent agents
-
-#### Module 8: Building Your First Autonomous AI Agent
-- `8.1` The Anatomy of an AI Agent: Deconstructing the core reasoning loop
-- `8.2` Giving Your Agent Superpowers: Web browsing, running code, and using APIs as tools
-- `8.3` Creating an Agent with Memory: Implementing short-term and long-term memory
-- `8.4` 🚀 **Project:** Research Assistant Agent — autonomously browses the web and summarizes findings on any topic
-
-#### Module 9: Building Multi-Agent Systems with LangGraph
-- `9.1` The Limits of Single Agents and the Need for Graphs
-- `9.2` Introduction to LangGraph: Defining states, nodes, and edges for complex agentic workflows
-- `9.3` Designing for Control: Implementing Human-in-the-Loop interruptions for critical oversight
-- `9.4` 🚀 **Project:** Collaborative AI Team — a planner agent that delegates tasks to specialized worker agents
-
-#### Module 10: Making Agents Smarter — Advanced Data Techniques
-- `10.1` Graph RAG: Equipping agents with knowledge graphs to understand complex relationships
-- `10.2` Multi-Modal Agents: Building systems that process and integrate text, images, and other data types
+### 🚀 Streaming ChatGPT Clone
+- Setting up the full-stack project
+- Streaming chat responses in real time
+- Markdown and code block rendering
+- Persisting responses to a database
+- Loading and managing conversation history
+- Token counting and handling context limits
 
 ---
 
-### 🔷 PART III — Production, Evaluation & Mastery
+## 2. AI System Design
 
-#### Module 11: Taking Agents to Production — Deployment & Scaling
-- `11.1` Architecting for Scale: Designing your AI agent as a robust microservice
-- `11.2` Cloud Deployment Mastery: Hosting and scaling your agent on AWS
-- `11.3` MCP (Model Control Plane) Server: Efficiently deploying and managing your AI microservice
-- `11.4` The Art of Fine-Tuning: Customizing a base model to create a specialized agent
+### RAG Architecture
+- What RAG is and the problem it solves
+- Indexing pipeline design
+- Query pipeline design
+- Fixed-size chunking
+- Semantic chunking
+- Recursive chunking
+- Choosing the right chunking strategy
+- Document parsing across PDFs, Markdown and HTML
+- Picking the right embedding model
 
-#### Module 12: Evaluating & Debugging Your Agents
-- `12.1` Observability for LLMs: Using LangSmith to trace, monitor, and debug your agent's reasoning
-- `12.2` Measuring Agent Performance: Key metrics for evaluating success and reliability
-- `12.3` Automated Evaluation: Implementing the "LLM as a Judge" technique to score agent outputs
+### Vector Search with Qdrant
+- What a vector database is under the hood
+- Running Qdrant locally with Docker
+- Storing and querying embeddings
+- Vector similarity search
+- Metadata filtering for scoped results
+- Reranking for better retrieval quality
 
-#### Module 13: Capstone Project — Full-Stack Autonomous AI Agent
-- 🎯 **Major Project:** Build a complete full-stack autonomous AI agent applying all knowledge from the course
+### Production Ingestion
+- Why ingestion should never block a web request
+- Queue-based ingestion architecture
+- Background workers for document processing
+- Handling failures and retrying jobs safely
+- Tracking ingestion progress
+
+---
+
+## 3. Vectorless Indexing
+
+### Where Vector RAG Fails
+- Chunk boundary problems that destroy meaning
+- Embedding drift over time
+- Opaque similarity scores that mislead retrieval
+- Questions that need reasoning across multiple chunks
+
+### Vectorless Retrieval
+- PageIndex retrieval without any vector database
+- Building an LLM-generated wiki from your documents
+- Using the wiki as an agent memory substrate
+- Vector vs vectorless tradeoffs
+- Hybrid strategies for real workloads
+- Deciding which approach your project actually needs
+
+---
+
+## 4. AI Powered Projects
+
+### 🚀 NotebookLM Clone
+- Uploading and indexing user documents
+- Querying across multiple documents at once
+- Multi-document reasoning
+- Handling large files and edge cases
+
+### 🚀 AI Pitch Deck
+- Prompt to outline generation
+- Outline to slides pipeline
+- Structured output for consistent slide formatting
+- Exporting the final deck as a downloadable file
+
+---
+
+## 5. Agentic Workflows
+
+### Agent Fundamentals
+- The difference between a chain and an agent
+- The perceive-decide-act loop in code
+- Designing tools with strict JSON schemas
+- Parallel vs sequential tool calls
+- Guardrails and safe tool execution
+- Retries and error recovery
+- Preventing infinite loops and runaway agents
+
+### 🚀 CLI Agent from Scratch
+- Building the core agent loop in plain JavaScript
+- File read, write and directory tools
+- Shell command execution tool
+- Claude-Code-style CLI interface
+
+---
+
+## 6. Agentic SDK
+
+### OpenAI Agents SDK
+- Why frameworks exist and what they save you from
+- Rebuilding the CLI agent with the SDK
+- Defining agents and their instructions
+- Multi-agent handoffs and shared state
+- Input and output guardrails
+- Built-in tracing and session management
+
+### Managed Tools and Voice
+- File Search tool
+- Web Search tool
+- Code Interpreter tool
+- How the OpenAI Realtime API works
+- Building a real-time voice agent
+- Handling audio input and output streams
+
+---
+
+## 7. Claude 101
+
+### Claude's Unique Primitives
+- Long context window and what it makes possible
+- Sending PDFs directly without any parsing
+- Getting inline citations from Claude responses
+- What prompt caching is and how it works
+- Setting up manual prompt caching in API calls
+- Measuring cost savings from caching
+- Extended thinking and when to use it
+- Structured tool use and output schemas
+- Message batches for bulk processing
+
+### Claude Agent SDK
+- Setting up the Claude Agent SDK in Node.js
+- Defining tools and writing system prompts
+- Building a full agent loop end-to-end
+- Managing multi-turn conversations
+- Picking the right Claude model per task
+- Claude vs OpenAI for agentic workloads
+
+---
+
+## 8. Agentic AI Project
+
+### 🚀 AutoWiki for Git
+- Repository indexing progress
+- File tree explorer
+- Search files, functions and classes
+- Copy AI-generated docs
+- Export wiki as Markdown or PDF
+
+---
+
+## 9. Memory Layer
+
+### Architecture
+- Why LLMs are stateless by default
+- Short-term memory and the context window
+- Long-term memory stored outside the model
+- Episodic memory for past interactions
+- Semantic memory for facts and user knowledge
+- Memory write, update and forget policies
+
+### Implementations
+- Integrating Mem0 into an existing agent
+- Writing and retrieving personal memories
+- What a knowledge graph is and why it fits memory
+- Setting up Neo4j and connecting it to your agent
+- Storing memory as nodes and relationships
+- Querying connected memories across sessions
+- Building a personal AI that remembers you
+
+---
+
+## 10. Adapting AI Ecosystem
+
+### MCP
+- What the Model Context Protocol is
+- Why MCP became the industry standard
+- MCP architecture: clients, servers and transports
+- Building your first MCP server
+- Exposing tools through the MCP interface
+- Publishing your server for others to install
+- Connecting any MCP-aware client on day one
+
+### Skills
+- What a Claude Skill is
+- Packaging agentic capabilities as a Skill
+- Defining input and output schemas
+- Distributing your Skill in the AI ecosystem
+
+### Plugins
+- How Plugins differ from Skills
+- Building and registering a Plugin
+- Shipping a public portfolio of everything you built
+
+---
+
+## Bonus
+
+- 💰 Bounties
+- 🧠 Live Interactive Quizzes
+- 🏆 Hackathons
+- 🤝 Project Peer Review
+
+---
+
+## 🚀 Projects
+
+| # | Project | Section |
+|---|---|---|
+| 1 | Streaming ChatGPT Clone | Foundation |
+| 2 | NotebookLM Clone | AI Powered Projects |
+| 3 | AI Pitch Deck | AI Powered Projects |
+| 4 | CLI Agent from Scratch | Agentic Workflows |
+| 5 | AutoWiki for Git | Agentic AI Project |
 
 ---
 
 ## 🛠️ Tech Stack
 
-| Category | Tools / Libraries |
+| Category | Tools |
 |---|---|
 | **Language** | JavaScript (Node.js) |
-| **LLM Orchestration** | LangChain.js |
-| **Agentic Workflows** | LangGraph |
-| **Observability & Debugging** | LangSmith |
-| **Vector Databases** | Qdrant, Pinecone, PG Vector |
-| **LLM Providers** | OpenAI (GPT), Meta (Llama), Google |
-| **Deployment** | AWS, Microservices |
-
----
-
-## 🚀 Projects in This Course
-
-| # | Project | Module |
-|---|---|---|
-| 1 | Chat with Your Documents (RAG App) | Module 7 |
-| 2 | Research Assistant Agent | Module 8 |
-| 3 | Collaborative AI Team (Multi-Agent System) | Module 9 |
-| 4 | Full-Stack Autonomous AI Agent (Capstone) | Module 13 |
-
----
-
-## 📁 Repository Structure
-
-```
-GENAI_JS/
-│
-├── module-01-intro-to-genai/
-├── module-02-tokens-prompts/
-├── module-03-deep-learning/
-├── module-04-transformers/
-├── module-05-embeddings-vectordb/
-├── module-06-langchain/
-├── module-07-rag/
-├── module-08-agents/
-├── module-09-langgraph/
-├── module-10-advanced-techniques/
-├── module-11-deployment/
-├── module-12-evaluation/
-├── module-13-capstone/
-│
-├── .env.example
-├── package.json
-└── README.md
-```
-
----
-
-## ⚙️ Getting Started
-
-```bash
-# Clone the repository
-git clone https://github.com/your-username/GENAI_JS.git
-cd GENAI_JS
-
-# Install dependencies
-npm install
-
-# Set up environment variables
-cp .env.example .env
-# Add your API keys to the .env file
-
-# Run any module
-node module-06-langchain/index.js
-```
-
----
-
-## 🔑 Environment Variables
-
-Add the following variables to your `.env` file:
-
-```env
-OPENAI_API_KEY=your_openai_key_here
-LANGCHAIN_API_KEY=your_langsmith_key_here
-LANGCHAIN_TRACING_V2=true
-LANGCHAIN_PROJECT=GENAI_JS
-PINECONE_API_KEY=your_pinecone_key_here
-```
-
----
-
-## 👨‍🏫 Instructor
-
-**Rohit Negi**
-- Founder, Coder Army & Strike
-- IIT Expert | DSA & GenAI Educator
-- 🔗 [Strike Platform](https://strikes.in)
-
----
-
-## 📜 License
-
-This repository is for **educational purposes only**. All course content belongs to **Rohit Negi / Strike**.
-
----
-
-> ⭐ If you find this helpful, please **star** the repo and share it with your batchmates!
+| **LLM APIs** | OpenAI, Claude, Gemini |
+| **Local Models** | Ollama |
+| **Vector Database** | Qdrant (with Docker) |
+| **Agent SDKs** | OpenAI Agents SDK, Claude Agent SDK |
+| **Memory** | Mem0, Neo4j |
+| **Ecosystem** | MCP, Skills, Plugins |
