@@ -18,6 +18,7 @@
   },
   "homepage": "https://github.com/singhayush007/GENAI_JS#readme",
   "dependencies": {
+    "axios": "^1.23.0",
     "openai": "^7.83.0",
     "tiktoken": "^1.0.22"
   }
