@@ -3,6 +3,8 @@ import { OpenAI } from "openai";
 const client = new OpenAI({
   apiKey: "",
 });
+
+
 client.chat.completions
   .create({
     model: "gpt-4",
